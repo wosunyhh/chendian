@@ -1,0 +1,38 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python cache / local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / build cache, if tools are added later
+node_modules/
+dist/
+build/
+.cache/
+
+# Temporary downloads and scratch exports
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Local web-scrape challenge pages; these are not useful project assets
+huaban_*.html
+
+# Local logs / databases
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+

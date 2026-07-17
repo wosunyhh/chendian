@@ -1,0 +1,1302 @@
+[
+  {
+    "version": 1,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 178,
+    "secondary_h": 196,
+    "accent_reserved_h": 358,
+    "main_hex": "#2de4de",
+    "secondary_hex": "#1d96c2",
+    "accent_reserved_hex": "#e63339",
+    "main_rgb": [
+      45,
+      228,
+      222
+    ],
+    "secondary_rgb": [
+      29,
+      150,
+      194
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      57
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-01_60-2de4de_30-1d96c2.png"
+  },
+  {
+    "version": 2,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 166,
+    "secondary_h": 148,
+    "accent_reserved_h": 346,
+    "main_hex": "#23e7b9",
+    "secondary_hex": "#1ccc6e",
+    "accent_reserved_hex": "#e6335d",
+    "main_rgb": [
+      35,
+      231,
+      185
+    ],
+    "secondary_rgb": [
+      28,
+      204,
+      110
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      93
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-02_60-23e7b9_30-1ccc6e.png"
+  },
+  {
+    "version": 3,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 154,
+    "secondary_h": 172,
+    "accent_reserved_h": 334,
+    "main_hex": "#1ce48d",
+    "secondary_hex": "#24c9b3",
+    "accent_reserved_hex": "#e63380",
+    "main_rgb": [
+      28,
+      228,
+      141
+    ],
+    "secondary_rgb": [
+      36,
+      201,
+      179
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      128
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-03_60-1ce48d_30-24c9b3.png"
+  },
+  {
+    "version": 4,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 142,
+    "secondary_h": 124,
+    "accent_reserved_h": 322,
+    "main_hex": "#20d663",
+    "secondary_hex": "#2fc139",
+    "accent_reserved_hex": "#e633a4",
+    "main_rgb": [
+      32,
+      214,
+      99
+    ],
+    "secondary_rgb": [
+      47,
+      193,
+      57
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      164
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-04_60-20d663_30-2fc139.png"
+  },
+  {
+    "version": 5,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 130,
+    "secondary_h": 148,
+    "accent_reserved_h": 310,
+    "main_hex": "#26c841",
+    "secondary_hex": "#34bb73",
+    "accent_reserved_hex": "#e633c8",
+    "main_rgb": [
+      38,
+      200,
+      65
+    ],
+    "secondary_rgb": [
+      52,
+      187,
+      115
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      200
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-05_60-26c841_30-34bb73.png"
+  },
+  {
+    "version": 6,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 118,
+    "secondary_h": 100,
+    "accent_reserved_h": 298,
+    "main_hex": "#2fc12a",
+    "secondary_hex": "#5eba31",
+    "accent_reserved_hex": "#e033e6",
+    "main_rgb": [
+      47,
+      193,
+      42
+    ],
+    "secondary_rgb": [
+      94,
+      186,
+      49
+    ],
+    "accent_reserved_rgb": [
+      224,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-06_60-2fc12a_30-5eba31.png"
+  },
+  {
+    "version": 7,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 106,
+    "secondary_h": 124,
+    "accent_reserved_h": 286,
+    "main_hex": "#4dc32a",
+    "secondary_hex": "#2cb835",
+    "accent_reserved_hex": "#bc33e6",
+    "main_rgb": [
+      77,
+      195,
+      42
+    ],
+    "secondary_rgb": [
+      44,
+      184,
+      53
+    ],
+    "accent_reserved_rgb": [
+      188,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-07_60-4dc32a_30-2cb835.png"
+  },
+  {
+    "version": 8,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 94,
+    "secondary_h": 76,
+    "accent_reserved_h": 274,
+    "main_hex": "#6ecd26",
+    "secondary_hex": "#8eb328",
+    "accent_reserved_hex": "#9833e6",
+    "main_rgb": [
+      110,
+      205,
+      38
+    ],
+    "secondary_rgb": [
+      142,
+      179,
+      40
+    ],
+    "accent_reserved_rgb": [
+      152,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-08_60-6ecd26_30-8eb328.png"
+  },
+  {
+    "version": 9,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 82,
+    "secondary_h": 100,
+    "accent_reserved_h": 262,
+    "main_hex": "#97dc20",
+    "secondary_hex": "#53ab26",
+    "accent_reserved_hex": "#7433e6",
+    "main_rgb": [
+      151,
+      220,
+      32
+    ],
+    "secondary_rgb": [
+      83,
+      171,
+      38
+    ],
+    "accent_reserved_rgb": [
+      116,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-09_60-97dc20_30-53ab26.png"
+  },
+  {
+    "version": 10,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 70,
+    "secondary_h": 52,
+    "accent_reserved_h": 250,
+    "main_hex": "#c4e522",
+    "secondary_hex": "#a69522",
+    "accent_reserved_hex": "#5133e6",
+    "main_rgb": [
+      196,
+      229,
+      34
+    ],
+    "secondary_rgb": [
+      166,
+      149,
+      34
+    ],
+    "accent_reserved_rgb": [
+      81,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-10_60-c4e522_30-a69522.png"
+  },
+  {
+    "version": 11,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 58,
+    "secondary_h": 76,
+    "accent_reserved_h": 238,
+    "main_hex": "#e7e128",
+    "secondary_hex": "#81a51d",
+    "accent_reserved_hex": "#3339e6",
+    "main_rgb": [
+      231,
+      225,
+      40
+    ],
+    "secondary_rgb": [
+      129,
+      165,
+      29
+    ],
+    "accent_reserved_rgb": [
+      51,
+      57,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-11_60-e7e128_30-81a51d.png"
+  },
+  {
+    "version": 12,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 46,
+    "secondary_h": 28,
+    "accent_reserved_h": 226,
+    "main_hex": "#e4ba2f",
+    "secondary_hex": "#a35a1a",
+    "accent_reserved_hex": "#335de6",
+    "main_rgb": [
+      228,
+      186,
+      47
+    ],
+    "secondary_rgb": [
+      163,
+      90,
+      26
+    ],
+    "accent_reserved_rgb": [
+      51,
+      93,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-12_60-e4ba2f_30-a35a1a.png"
+  },
+  {
+    "version": 13,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 34,
+    "secondary_h": 52,
+    "accent_reserved_h": 214,
+    "main_hex": "#dd9435",
+    "secondary_hex": "#9f8e1e",
+    "accent_reserved_hex": "#3380e6",
+    "main_rgb": [
+      221,
+      148,
+      53
+    ],
+    "secondary_rgb": [
+      159,
+      142,
+      30
+    ],
+    "accent_reserved_rgb": [
+      51,
+      128,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-13_60-dd9435_30-9f8e1e.png"
+  },
+  {
+    "version": 14,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 22,
+    "secondary_h": 4,
+    "accent_reserved_h": 202,
+    "main_hex": "#d67136",
+    "secondary_hex": "#982f27",
+    "accent_reserved_hex": "#33a4e6",
+    "main_rgb": [
+      214,
+      113,
+      54
+    ],
+    "secondary_rgb": [
+      152,
+      47,
+      39
+    ],
+    "accent_reserved_rgb": [
+      51,
+      164,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-14_60-d67136_30-982f27.png"
+  },
+  {
+    "version": 15,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 10,
+    "secondary_h": 28,
+    "accent_reserved_h": 190,
+    "main_hex": "#d24c31",
+    "secondary_hex": "#965f2f",
+    "accent_reserved_hex": "#33c8e6",
+    "main_rgb": [
+      210,
+      76,
+      49
+    ],
+    "secondary_rgb": [
+      150,
+      95,
+      47
+    ],
+    "accent_reserved_rgb": [
+      51,
+      200,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-15_60-d24c31_30-965f2f.png"
+  },
+  {
+    "version": 16,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 358,
+    "secondary_h": 340,
+    "accent_reserved_h": 178,
+    "main_hex": "#ce2b30",
+    "secondary_hex": "#9d3054",
+    "accent_reserved_hex": "#33e6e0",
+    "main_rgb": [
+      206,
+      43,
+      48
+    ],
+    "secondary_rgb": [
+      157,
+      48,
+      84
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      224
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-16_60-ce2b30_30-9d3054.png"
+  },
+  {
+    "version": 17,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 346,
+    "secondary_h": 4,
+    "accent_reserved_h": 166,
+    "main_hex": "#cd234b",
+    "secondary_hex": "#af3128",
+    "accent_reserved_hex": "#33e6bc",
+    "main_rgb": [
+      205,
+      35,
+      75
+    ],
+    "secondary_rgb": [
+      175,
+      49,
+      40
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      188
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-17_60-cd234b_30-af3128.png"
+  },
+  {
+    "version": 18,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 334,
+    "secondary_h": 316,
+    "accent_reserved_h": 154,
+    "main_hex": "#cf1c6a",
+    "secondary_hex": "#c11e96",
+    "accent_reserved_hex": "#33e698",
+    "main_rgb": [
+      207,
+      28,
+      106
+    ],
+    "secondary_rgb": [
+      193,
+      30,
+      150
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      152
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-18_60-cf1c6a_30-c11e96.png"
+  },
+  {
+    "version": 19,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 322,
+    "secondary_h": 340,
+    "accent_reserved_h": 142,
+    "main_hex": "#d3188f",
+    "secondary_hex": "#cb1c57",
+    "accent_reserved_hex": "#33e674",
+    "main_rgb": [
+      211,
+      24,
+      143
+    ],
+    "secondary_rgb": [
+      203,
+      28,
+      87
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      116
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-19_60-d3188f_30-cb1c57.png"
+  },
+  {
+    "version": 20,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 310,
+    "secondary_h": 292,
+    "accent_reserved_h": 130,
+    "main_hex": "#d719b8",
+    "secondary_hex": "#b423ca",
+    "accent_reserved_hex": "#33e651",
+    "main_rgb": [
+      215,
+      25,
+      184
+    ],
+    "secondary_rgb": [
+      180,
+      35,
+      202
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      81
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-20_60-d719b8_30-b423ca.png"
+  },
+  {
+    "version": 21,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 298,
+    "secondary_h": 316,
+    "accent_reserved_h": 118,
+    "main_hex": "#d41fda",
+    "secondary_hex": "#c22d9b",
+    "accent_reserved_hex": "#39e633",
+    "main_rgb": [
+      212,
+      31,
+      218
+    ],
+    "secondary_rgb": [
+      194,
+      45,
+      155
+    ],
+    "accent_reserved_rgb": [
+      57,
+      230,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-21_60-d41fda_30-c22d9b.png"
+  },
+  {
+    "version": 22,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 286,
+    "secondary_h": 268,
+    "accent_reserved_h": 106,
+    "main_hex": "#b02bd8",
+    "secondary_hex": "#7332bd",
+    "accent_reserved_hex": "#5de633",
+    "main_rgb": [
+      176,
+      43,
+      216
+    ],
+    "secondary_rgb": [
+      115,
+      50,
+      189
+    ],
+    "accent_reserved_rgb": [
+      93,
+      230,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-22_60-b02bd8_30-7332bd.png"
+  },
+  {
+    "version": 23,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 274,
+    "secondary_h": 292,
+    "accent_reserved_h": 94,
+    "main_hex": "#9138d5",
+    "secondary_hex": "#a830ba",
+    "accent_reserved_hex": "#80e633",
+    "main_rgb": [
+      145,
+      56,
+      213
+    ],
+    "secondary_rgb": [
+      168,
+      48,
+      186
+    ],
+    "accent_reserved_rgb": [
+      128,
+      230,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-23_60-9138d5_30-a830ba.png"
+  },
+  {
+    "version": 24,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 262,
+    "secondary_h": 244,
+    "accent_reserved_h": 82,
+    "main_hex": "#753dd5",
+    "secondary_hex": "#352cb7",
+    "accent_reserved_hex": "#a4e633",
+    "main_rgb": [
+      117,
+      61,
+      213
+    ],
+    "secondary_rgb": [
+      53,
+      44,
+      183
+    ],
+    "accent_reserved_rgb": [
+      164,
+      230,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-24_60-753dd5_30-352cb7.png"
+  },
+  {
+    "version": 25,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 250,
+    "secondary_h": 268,
+    "accent_reserved_h": 70,
+    "main_hex": "#553ad9",
+    "secondary_hex": "#692ab1",
+    "accent_reserved_hex": "#c8e633",
+    "main_rgb": [
+      85,
+      58,
+      217
+    ],
+    "secondary_rgb": [
+      105,
+      42,
+      177
+    ],
+    "accent_reserved_rgb": [
+      200,
+      230,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-25_60-553ad9_30-692ab1.png"
+  },
+  {
+    "version": 26,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 238,
+    "secondary_h": 220,
+    "accent_reserved_h": 58,
+    "main_hex": "#3036df",
+    "secondary_hex": "#2753aa",
+    "accent_reserved_hex": "#e6e033",
+    "main_rgb": [
+      48,
+      54,
+      223
+    ],
+    "secondary_rgb": [
+      39,
+      83,
+      170
+    ],
+    "accent_reserved_rgb": [
+      230,
+      224,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-26_60-3036df_30-2753aa.png"
+  },
+  {
+    "version": 27,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 226,
+    "secondary_h": 244,
+    "accent_reserved_h": 46,
+    "main_hex": "#2250e4",
+    "secondary_hex": "#2c23a6",
+    "accent_reserved_hex": "#e6bc33",
+    "main_rgb": [
+      34,
+      80,
+      228
+    ],
+    "secondary_rgb": [
+      44,
+      35,
+      166
+    ],
+    "accent_reserved_rgb": [
+      230,
+      188,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-27_60-2250e4_30-2c23a6.png"
+  },
+  {
+    "version": 28,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 214,
+    "secondary_h": 196,
+    "accent_reserved_h": 34,
+    "main_hex": "#1971e3",
+    "secondary_hex": "#1d81a5",
+    "accent_reserved_hex": "#e69833",
+    "main_rgb": [
+      25,
+      113,
+      227
+    ],
+    "secondary_rgb": [
+      29,
+      129,
+      165
+    ],
+    "accent_reserved_rgb": [
+      230,
+      152,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-28_60-1971e3_30-1d81a5.png"
+  },
+  {
+    "version": 29,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 202,
+    "secondary_h": 220,
+    "accent_reserved_h": 22,
+    "main_hex": "#1b92d8",
+    "secondary_hex": "#1948a4",
+    "accent_reserved_hex": "#e67433",
+    "main_rgb": [
+      27,
+      146,
+      216
+    ],
+    "secondary_rgb": [
+      25,
+      72,
+      164
+    ],
+    "accent_reserved_rgb": [
+      230,
+      116,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-29_60-1b92d8_30-1948a4.png"
+  },
+  {
+    "version": 30,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 190,
+    "secondary_h": 172,
+    "accent_reserved_h": 10,
+    "main_hex": "#20afcc",
+    "secondary_hex": "#1da08f",
+    "accent_reserved_hex": "#e65133",
+    "main_rgb": [
+      32,
+      175,
+      204
+    ],
+    "secondary_rgb": [
+      29,
+      160,
+      143
+    ],
+    "accent_reserved_rgb": [
+      230,
+      81,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-30_60-20afcc_30-1da08f.png"
+  },
+  {
+    "version": 31,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 182,
+    "secondary_h": 200,
+    "accent_reserved_h": 2,
+    "main_hex": "#26bfc4",
+    "secondary_hex": "#267399",
+    "accent_reserved_hex": "#e63933",
+    "main_rgb": [
+      38,
+      191,
+      196
+    ],
+    "secondary_rgb": [
+      38,
+      115,
+      153
+    ],
+    "accent_reserved_rgb": [
+      230,
+      57,
+      51
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-31_60-26bfc4_30-267399.png"
+  },
+  {
+    "version": 32,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 170,
+    "secondary_h": 152,
+    "accent_reserved_h": 350,
+    "main_hex": "#2bc4aa",
+    "secondary_hex": "#2f9666",
+    "accent_reserved_hex": "#e63351",
+    "main_rgb": [
+      43,
+      196,
+      170
+    ],
+    "secondary_rgb": [
+      47,
+      150,
+      102
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      81
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-32_60-2bc4aa_30-2f9666.png"
+  },
+  {
+    "version": 33,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 158,
+    "secondary_h": 176,
+    "accent_reserved_h": 338,
+    "main_hex": "#2bcb90",
+    "secondary_hex": "#319d96",
+    "accent_reserved_hex": "#e63374",
+    "main_rgb": [
+      43,
+      203,
+      144
+    ],
+    "secondary_rgb": [
+      49,
+      157,
+      150
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      116
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-33_60-2bcb90_30-319d96.png"
+  },
+  {
+    "version": 34,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 146,
+    "secondary_h": 128,
+    "accent_reserved_h": 326,
+    "main_hex": "#28d874",
+    "secondary_hex": "#29ae3b",
+    "accent_reserved_hex": "#e63398",
+    "main_rgb": [
+      40,
+      216,
+      116
+    ],
+    "secondary_rgb": [
+      41,
+      174,
+      59
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      152
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-34_60-28d874_30-29ae3b.png"
+  },
+  {
+    "version": 35,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 134,
+    "secondary_h": 152,
+    "accent_reserved_h": 314,
+    "main_hex": "#29e154",
+    "secondary_hex": "#20c075",
+    "accent_reserved_hex": "#e633bc",
+    "main_rgb": [
+      41,
+      225,
+      84
+    ],
+    "secondary_rgb": [
+      32,
+      192,
+      117
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      188
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-35_60-29e154_30-20c075.png"
+  },
+  {
+    "version": 36,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 122,
+    "secondary_h": 104,
+    "accent_reserved_h": 302,
+    "main_hex": "#2be631",
+    "secondary_hex": "#4bcb1d",
+    "accent_reserved_hex": "#e633e0",
+    "main_rgb": [
+      43,
+      230,
+      49
+    ],
+    "secondary_rgb": [
+      75,
+      203,
+      29
+    ],
+    "accent_reserved_rgb": [
+      230,
+      51,
+      224
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-36_60-2be631_30-4bcb1d.png"
+  },
+  {
+    "version": 37,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 110,
+    "secondary_h": 128,
+    "accent_reserved_h": 290,
+    "main_hex": "#4be72c",
+    "secondary_hex": "#23ca39",
+    "accent_reserved_hex": "#c833e6",
+    "main_rgb": [
+      75,
+      231,
+      44
+    ],
+    "secondary_rgb": [
+      35,
+      202,
+      57
+    ],
+    "accent_reserved_rgb": [
+      200,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-37_60-4be72c_30-23ca39.png"
+  },
+  {
+    "version": 38,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 98,
+    "secondary_h": 80,
+    "accent_reserved_h": 278,
+    "main_hex": "#70e32e",
+    "secondary_hex": "#91c42c",
+    "accent_reserved_hex": "#a433e6",
+    "main_rgb": [
+      112,
+      227,
+      46
+    ],
+    "secondary_rgb": [
+      145,
+      196,
+      44
+    ],
+    "accent_reserved_rgb": [
+      164,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-38_60-70e32e_30-91c42c.png"
+  },
+  {
+    "version": 39,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 86,
+    "secondary_h": 104,
+    "accent_reserved_h": 266,
+    "main_hex": "#90db2e",
+    "secondary_hex": "#56be31",
+    "accent_reserved_hex": "#8033e6",
+    "main_rgb": [
+      144,
+      219,
+      46
+    ],
+    "secondary_rgb": [
+      86,
+      190,
+      49
+    ],
+    "accent_reserved_rgb": [
+      128,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-39_60-90db2e_30-56be31.png"
+  },
+  {
+    "version": 40,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 74,
+    "secondary_h": 56,
+    "accent_reserved_h": 254,
+    "main_hex": "#acd32c",
+    "secondary_hex": "#bbb22f",
+    "accent_reserved_hex": "#5d33e6",
+    "main_rgb": [
+      172,
+      211,
+      44
+    ],
+    "secondary_rgb": [
+      187,
+      178,
+      47
+    ],
+    "accent_reserved_rgb": [
+      93,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-40_60-acd32c_30-bbb22f.png"
+  },
+  {
+    "version": 41,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 62,
+    "secondary_h": 80,
+    "accent_reserved_h": 242,
+    "main_hex": "#c4c92c",
+    "secondary_hex": "#89b72c",
+    "accent_reserved_hex": "#3933e6",
+    "main_rgb": [
+      196,
+      201,
+      44
+    ],
+    "secondary_rgb": [
+      137,
+      183,
+      44
+    ],
+    "accent_reserved_rgb": [
+      57,
+      51,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-41_60-c4c92c_30-89b72c.png"
+  },
+  {
+    "version": 42,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 50,
+    "secondary_h": 32,
+    "accent_reserved_h": 230,
+    "main_hex": "#c6ac28",
+    "secondary_hex": "#b0722b",
+    "accent_reserved_hex": "#3351e6",
+    "main_rgb": [
+      198,
+      172,
+      40
+    ],
+    "secondary_rgb": [
+      176,
+      114,
+      43
+    ],
+    "accent_reserved_rgb": [
+      51,
+      81,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-42_60-c6ac28_30-b0722b.png"
+  },
+  {
+    "version": 43,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 38,
+    "secondary_h": 56,
+    "accent_reserved_h": 218,
+    "main_hex": "#ca8c21",
+    "secondary_hex": "#a8a029",
+    "accent_reserved_hex": "#3374e6",
+    "main_rgb": [
+      202,
+      140,
+      33
+    ],
+    "secondary_rgb": [
+      168,
+      160,
+      41
+    ],
+    "accent_reserved_rgb": [
+      51,
+      116,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-43_60-ca8c21_30-a8a029.png"
+  },
+  {
+    "version": 44,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 26,
+    "secondary_h": 8,
+    "accent_reserved_h": 206,
+    "main_hex": "#d26a1b",
+    "secondary_hex": "#a53524",
+    "accent_reserved_hex": "#3398e6",
+    "main_rgb": [
+      210,
+      106,
+      27
+    ],
+    "secondary_rgb": [
+      165,
+      53,
+      36
+    ],
+    "accent_reserved_rgb": [
+      51,
+      152,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-44_60-d26a1b_30-a53524.png"
+  },
+  {
+    "version": 45,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 14,
+    "secondary_h": 32,
+    "accent_reserved_h": 194,
+    "main_hex": "#db4618",
+    "secondary_hex": "#a5651d",
+    "accent_reserved_hex": "#33bce6",
+    "main_rgb": [
+      219,
+      70,
+      24
+    ],
+    "secondary_rgb": [
+      165,
+      101,
+      29
+    ],
+    "accent_reserved_rgb": [
+      51,
+      188,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-45_60-db4618_30-a5651d.png"
+  },
+  {
+    "version": 46,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 2,
+    "secondary_h": 344,
+    "accent_reserved_h": 182,
+    "main_hex": "#e2221b",
+    "secondary_hex": "#a5183e",
+    "accent_reserved_hex": "#33e0e6",
+    "main_rgb": [
+      226,
+      34,
+      27
+    ],
+    "secondary_rgb": [
+      165,
+      24,
+      62
+    ],
+    "accent_reserved_rgb": [
+      51,
+      224,
+      230
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-46_60-e2221b_30-a5183e.png"
+  },
+  {
+    "version": 47,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 350,
+    "secondary_h": 8,
+    "accent_reserved_h": 170,
+    "main_hex": "#df2847",
+    "secondary_hex": "#a12d1c",
+    "accent_reserved_hex": "#33e6c8",
+    "main_rgb": [
+      223,
+      40,
+      71
+    ],
+    "secondary_rgb": [
+      161,
+      45,
+      28
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      200
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-47_60-df2847_30-a12d1c.png"
+  },
+  {
+    "version": 48,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 338,
+    "secondary_h": 320,
+    "accent_reserved_h": 158,
+    "main_hex": "#d93672",
+    "secondary_hex": "#9a2573",
+    "accent_reserved_hex": "#33e6a4",
+    "main_rgb": [
+      217,
+      54,
+      114
+    ],
+    "secondary_rgb": [
+      154,
+      37,
+      115
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      164
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-48_60-d93672_30-9a2573.png"
+  },
+  {
+    "version": 49,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 326,
+    "secondary_h": 344,
+    "accent_reserved_h": 146,
+    "main_hex": "#d53e94",
+    "secondary_hex": "#962f4b",
+    "accent_reserved_hex": "#33e680",
+    "main_rgb": [
+      213,
+      62,
+      148
+    ],
+    "secondary_rgb": [
+      150,
+      47,
+      75
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      128
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-49_60-d53e94_30-962f4b.png"
+  },
+  {
+    "version": 50,
+    "rule": "60% main adjacent color + 30% adjacent secondary; 10% complementary accent reserved for future pieces/items and not drawn",
+    "main_h": 314,
+    "secondary_h": 296,
+    "accent_reserved_h": 134,
+    "main_hex": "#d53db2",
+    "secondary_hex": "#95319c",
+    "accent_reserved_hex": "#33e65d",
+    "main_rgb": [
+      213,
+      61,
+      178
+    ],
+    "secondary_rgb": [
+      149,
+      49,
+      156
+    ],
+    "accent_reserved_rgb": [
+      51,
+      230,
+      93
+    ],
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\imagegen\\colorways-50-golden-60-30-final\\colorway-50_60-d53db2_30-95319c.png"
+  }
+]

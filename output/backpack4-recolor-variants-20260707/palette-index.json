@@ -1,0 +1,98 @@
+[
+  {
+    "version": "01",
+    "name": "薄荷青蓝",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#2de4de",
+    "secondary_hex": "#1d96c2",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\01_mint_teal_2de4de_1d96c2.png"
+  },
+  {
+    "version": "02",
+    "name": "翡翠绿",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#20d663",
+    "secondary_hex": "#2fc139",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\02_jade_green_20d663_2fc139.png"
+  },
+  {
+    "version": "03",
+    "name": "青柠橄榄",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#c4e522",
+    "secondary_hex": "#a69522",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\03_lime_olive_c4e522_a69522.png"
+  },
+  {
+    "version": "04",
+    "name": "金橙",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#e4ba2f",
+    "secondary_hex": "#a35a1a",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\04_gold_orange_e4ba2f_a35a1a.png"
+  },
+  {
+    "version": "05",
+    "name": "蜂蜜珊瑚",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#d67136",
+    "secondary_hex": "#982f27",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\05_honey_coral_d67136_982f27.png"
+  },
+  {
+    "version": "06",
+    "name": "珊瑚红",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#ce2b30",
+    "secondary_hex": "#9d3054",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\06_coral_red_ce2b30_9d3054.png"
+  },
+  {
+    "version": "07",
+    "name": "玫瑰洋红",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#d3188f",
+    "secondary_hex": "#cb1c57",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\07_rose_magenta_d3188f_cb1c57.png"
+  },
+  {
+    "version": "08",
+    "name": "紫罗兰",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#9138d5",
+    "secondary_hex": "#a830ba",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\08_violet_9138d5_a830ba.png"
+  },
+  {
+    "version": "09",
+    "name": "皇家蓝紫",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#553ad9",
+    "secondary_hex": "#692ab1",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\09_royal_purple_553ad9_692ab1.png"
+  },
+  {
+    "version": "10",
+    "name": "深海蓝",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#1971e3",
+    "secondary_hex": "#1d81a5",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\10_ocean_blue_1971e3_1d81a5.png"
+  },
+  {
+    "version": "11",
+    "name": "松石湖蓝",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#20afcc",
+    "secondary_hex": "#1da08f",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\11_turquoise_20afcc_1da08f.png"
+  },
+  {
+    "version": "12",
+    "name": "孔雀青绿",
+    "rule": "60% main adjacent color + 30% secondary; original shading and highlights preserved",
+    "main_hex": "#2bc4aa",
+    "secondary_hex": "#2f9666",
+    "file": "C:\\Users\\EDY\\Documents\\New project 3\\output\\backpack4-recolor-variants-20260707\\12_peacock_green_2bc4aa_2f9666.png"
+  }
+]
